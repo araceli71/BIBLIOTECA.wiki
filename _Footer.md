@@ -1,7 +1,7 @@
 # 1. Conformación Legal del Grupo
 1.1. Sociedad de Responsabilidad Limitada (SRL)
 
-Constitución Legal: El equipo se constituye como una Sociedad de Responsabilidad Limitada (SRL) en Argentina.
+## Constitución Legal: El equipo se constituye como una Sociedad de Responsabilidad Limitada (SRL) en Argentina.
 Socios Fundadores: Araceli y Sofía, quienes también actúan como CEO.
 Contratación de Empleados: Los empleados serán contratados bajo acuerdos laborales que incluirán cláusulas de confidencialidad, propiedad intelectual, derechos y responsabilidades.
 1.2. Acuerdo Laboral
