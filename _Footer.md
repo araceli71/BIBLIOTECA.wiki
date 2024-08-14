@@ -33,43 +33,49 @@ Acción Legal: Demanda civil por infracción de derechos de autor y propiedad in
 # 5. Adulteración de la Base de Datos de Manera Externa
 5.1. Protección Legal Internacional
 
-Instrumentos Legales:
+# Instrumentos Legales:
 Leyes de Protección de Datos Internacionales: La empresa puede recurrir a tratados internacionales como el Reglamento General de Protección de Datos (GDPR) de la Unión Europea, si aplica, o convenios internacionales sobre ciberseguridad.
 Tratados de Comercio Electrónico: Aplicación de tratados y acuerdos internacionales que regulen el comercio electrónico y la protección de datos.
-6. Implementación de Seguridad según la Ley de Protección de Datos Personales
+
+# 6. Implementación de Seguridad según la Ley de Protección de Datos Personales
 6.1. Requisitos de Seguridad
 
 Cumplimiento de la Ley: De acuerdo con la Ley de Protección de Datos Personales (Ley 25.326 en Argentina), se deben implementar medidas de seguridad adecuadas para proteger los datos personales.
 Medidas de Seguridad:
 Seguridad Física y Técnica: Implementar controles de acceso, encriptación de datos, y medidas para proteger la integridad y confidencialidad de los datos.
 Procedimientos de Seguridad: Desarrollar procedimientos para la gestión de incidentes de seguridad, evaluaciones de riesgos periódicas, y actualizaciones de seguridad.
-7. Registro Nacional de Software
+
+# 7. Registro Nacional de Software
 7.1. Requisitos para el Registro
 
 Registro de Software: Para que el programa sea parte del Registro Nacional de Software en Argentina, se deben cumplir ciertos requisitos, incluyendo:
 Documentación Técnica: Presentar la documentación técnica del software, que detalle el funcionamiento, las características y los objetivos del programa.
 Formulario de Inscripción: Completar el formulario de inscripción proporcionado por la Dirección Nacional de Derecho de Autor.
 Pago de Tasas: Abonar las tasas correspondientes para el registro.
-8. Salvaguarda del Código según la Ley de Propiedad Intelectual
+
+# 8. Salvaguarda del Código según la Ley de Propiedad Intelectual
 8.1. Protección del Código
 
 Ley de Propiedad Intelectual: La Ley 11.723 de Propiedad Intelectual en Argentina protege el software contra la replicación no autorizada.
 Medidas Legales:
 Demandas por Infracción: Presentar una demanda por infracción de derechos de autor si el código es replicado sin permiso.
 Acciones Preventivas: Implementar medidas de protección como acuerdos de confidencialidad y controles de acceso para proteger el código.
-9. Reutilización Internacional del Código
+
+# 9. Reutilización Internacional del Código
 9.1. Protección Internacional
 
 Instrumentos Legales Internacionales:
 Convenios Internacionales: Utilizar convenios internacionales como el Convenio de Berna para la Protección de las Obras Literarias y Artísticas, que protege los derechos de autor a nivel internacional.
 Acciones Legales Internacionales: En caso de reutilización no autorizada a nivel internacional, la empresa puede recurrir a la legislación del país donde ocurrió la infracción y a los mecanismos de resolución de disputas internacionales.
-10. Adulteración de Datos Externos Internacionalmente
+
+# 10. Adulteración de Datos Externos Internacionalmente
 10.1. Respaldo Legal Internacional
 
 Instrumentos Legales Internacionales:
 Tratados y Convenciones: Apoyarse en tratados internacionales sobre protección de datos y ciberseguridad, como el GDPR si aplica, o acuerdos internacionales específicos para la protección de datos y delitos cibernéticos.
 Cooperación Internacional: Colaborar con autoridades internacionales y utilizar mecanismos de cooperación para abordar la adulteración de datos.
-11. Denuncia por Divulgación de Datos Personales
+
+# 11. Denuncia por Divulgación de Datos Personales
 11.1. Legislación Aplicable
 
 Legislación: En caso de denuncia por divulgación no autorizada de datos personales, se puede recurrir a la Ley de Protección de Datos Personales (Ley 25.326 en Argentina).
