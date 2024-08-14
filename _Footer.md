@@ -1,4 +1,4 @@
-1. Conformación Legal del Grupo
+# 1. Conformación Legal del Grupo
 1.1. Sociedad de Responsabilidad Limitada (SRL)
 
 Constitución Legal: El equipo se constituye como una Sociedad de Responsabilidad Limitada (SRL) en Argentina.
@@ -9,7 +9,8 @@ Contratación de Empleados: Los empleados serán contratados bajo acuerdos labor
 Confidencialidad: Asegurar que los empleados mantengan la confidencialidad sobre la información sensible y los datos del proyecto.
 Propiedad Intelectual: Definir claramente los derechos de propiedad intelectual sobre el código y otros recursos desarrollados.
 Derechos y Responsabilidades: Especificar las obligaciones y derechos de cada parte para evitar malentendidos y conflictos.
-2. Matriculación Profesional a Nivel Provincial
+
+# 2. Matriculación Profesional a Nivel Provincial
 2.1. Inscripción en el Colegio de Ingenieros de la Provincia de Córdoba
 
 Obligación Legal: Araceli y Sofía deben estar matriculadas en el Colegio de Ingenieros de la Provincia de Córdoba para ejercer legalmente como programadoras.
