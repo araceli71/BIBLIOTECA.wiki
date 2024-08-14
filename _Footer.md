@@ -6,14 +6,14 @@ Socios Fundadores: Araceli y Sofía, quienes también actúan como CEO.
 Contratación de Empleados: Los empleados serán contratados bajo acuerdos laborales que incluirán cláusulas de confidencialidad, propiedad intelectual, derechos y responsabilidades.
 1.2. Acuerdo Laboral
 
-Confidencialidad: Asegurar que los empleados mantengan la confidencialidad sobre la información sensible y los datos del proyecto.
+## Confidencialidad: Asegurar que los empleados mantengan la confidencialidad sobre la información sensible y los datos del proyecto.
 Propiedad Intelectual: Definir claramente los derechos de propiedad intelectual sobre el código y otros recursos desarrollados.
 Derechos y Responsabilidades: Especificar las obligaciones y derechos de cada parte para evitar malentendidos y conflictos.
 
 # 2. Matriculación Profesional a Nivel Provincial
 2.1. Inscripción en el Colegio de Ingenieros de la Provincia de Córdoba
 
-Obligación Legal: Araceli y Sofía deben estar matriculadas en el Colegio de Ingenieros de la Provincia de Córdoba para ejercer legalmente como programadoras.
+## Obligación Legal: Araceli y Sofía deben estar matriculadas en el Colegio de Ingenieros de la Provincia de Córdoba para ejercer legalmente como programadoras.
 Consecuencias por No Matricularse:
 Sanciones Administrativas: Posibles multas o sanciones impuestas por el colegio profesional.
 Impacto en la Empresa: Restricciones en la capacidad de operar como profesionales certificados y posibles implicaciones legales.
@@ -21,7 +21,7 @@ Impacto en la Empresa: Restricciones en la capacidad de operar como profesionale
 # 3. Divulgación de Datos de la Base de Datos Interna
 3.1. Protección de Datos
 
-Acción Legal: Los miembros del equipo deben informar a las autoridades competentes si hay divulgación no autorizada de datos.
+## Acción Legal: Los miembros del equipo deben informar a las autoridades competentes si hay divulgación no autorizada de datos.
 Medidas Legales: Iniciar acciones legales contra el individuo responsable, conforme a las leyes de protección de datos y propiedad intelectual.
 
 # 4. Reutilización del Código para Fines Personales
