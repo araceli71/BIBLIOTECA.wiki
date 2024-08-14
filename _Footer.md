@@ -17,17 +17,20 @@ Obligación Legal: Araceli y Sofía deben estar matriculadas en el Colegio de In
 Consecuencias por No Matricularse:
 Sanciones Administrativas: Posibles multas o sanciones impuestas por el colegio profesional.
 Impacto en la Empresa: Restricciones en la capacidad de operar como profesionales certificados y posibles implicaciones legales.
-3. Divulgación de Datos de la Base de Datos Interna
+
+# 3. Divulgación de Datos de la Base de Datos Interna
 3.1. Protección de Datos
 
 Acción Legal: Los miembros del equipo deben informar a las autoridades competentes si hay divulgación no autorizada de datos.
 Medidas Legales: Iniciar acciones legales contra el individuo responsable, conforme a las leyes de protección de datos y propiedad intelectual.
-4. Reutilización del Código para Fines Personales
+
+# 4. Reutilización del Código para Fines Personales
 4.1. Derechos de Autor y Propiedad Intelectual
 
 Legislación Aplicable: Según la legislación de la Provincia de Córdoba y el Código Penal Argentino.
 Acción Legal: Demanda civil por infracción de derechos de autor y propiedad intelectual contra quien reutilice el código sin autorización.
-5. Adulteración de la Base de Datos de Manera Externa
+
+# 5. Adulteración de la Base de Datos de Manera Externa
 5.1. Protección Legal Internacional
 
 Instrumentos Legales:
